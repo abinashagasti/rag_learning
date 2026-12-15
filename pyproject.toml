@@ -1,0 +1,31 @@
+[project]
+name = "rag-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "abinashagasti", email = "abinashagastiof99@gmail.com" }
+]
+requires-python = ">=3.13.2"
+dependencies = [
+    "chromadb>=1.5.9",
+    "dotenv>=0.9.9",
+    "faiss-cpu>=1.16.1",
+    "fonttools>=4.69.1",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.3",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.2",
+    "langchain-groq>=1.2.1",
+    "pymupdf>=2.2",
+    "pypdf>=7.3.1",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+rag-learning = "rag_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
